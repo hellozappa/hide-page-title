@@ -1,0 +1,9 @@
+{
+  "id": "hide-page-title",
+  "name": "Hide Page Title",
+  "version": "0.1.0",
+  "minAppVersion": "1.16.0",
+  "description": "Hide the first Markdown heading when it duplicates the inline title, with optional subtitle matching.",
+  "author": "Chris Zappa",
+  "isDesktopOnly": false
+}

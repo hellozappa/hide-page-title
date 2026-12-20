@@ -1,0 +1,7 @@
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.hide-page-title-line {
+  display: none !important;
+}
+
+.hide-page-title-section {
+  display: none;
+}
